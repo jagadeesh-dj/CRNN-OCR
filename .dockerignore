@@ -1,0 +1,41 @@
+# Ignore virtual environment directory
+venv/
+.venv/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore editor/IDE specific files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+# Ignore git specific files
+.git
+.gitignore
+
+# Ignore logs and temporary files
+*.log
+tmp/
+temp/
+
+# Ignore notebooks and their checkpoints
+notebook/
+.ipynb_checkpoints/
+
+# Ignore models directory if not needed in the final image, or if they are copied separately
+# models/ 
+
+# Ignore data directory if not needed in the final image
+# data/
+
+# Ignore local configuration files
+*.env
+.env.*
+config.local.py
+config.development.py

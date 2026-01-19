@@ -1,0 +1,18 @@
+# Core
+numpy<2
+pillow
+rapidfuzz
+
+# ONNX
+onnx
+onnxruntime
+
+# Web
+fastapi
+uvicorn
+python-multipart
+streamlit
+
+# OCR
+hezar
+opencv-python-headless
